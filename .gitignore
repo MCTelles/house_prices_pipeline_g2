@@ -1,0 +1,12 @@
+.venv/
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.claude/
+outputs/*.joblib
+_build/video_tmp/
+
+# Materiais de estudo locais e cópia da entrega (fora do repositório)
+G2_guia_de_estudo.pdf
+G2_video_explicativo.mp4
+Entrega_G2/
